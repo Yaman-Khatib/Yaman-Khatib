@@ -6,12 +6,21 @@ I’m a self-driven software developer with **2+ years of experience** building 
 
 ---
 
+## Experience
+Kuality AI 07/2025 - Present
+Backend Software Engineer – Enterprise Systems
+• Built key modules for Jet Plus, an accounting platform built on Domain Driven Architecture for a Gulf based jet services company.
+Implemented reporting modules, combining accounting rules with data synced from a legacy system.
+• Built and maintained features for invoice and payment processing with a focus on currency
+exchange differences and performance.
+• Integrating with legacy system to allow syncing operating data
+
 ## 🚀 Tech Stack
 
 * **Languages & Frameworks:** C#, ASP.NET Core, ABP Framework, EF Core (Advanced), ADO.NET, SQL Server
 * **Architecture & Design:** Domain-Driven Design (DDD), Clean Architecture, SOLID Principles, Modular Systems
-* **Frontend & Cross-Platform:** HTML, CSS, JavaScript, Flutter / Flutter Web
-* **Other Tools:** Git, RESTful APIs, Windows Services
+* **Frontend & Cross-Platform:** Angular, HTML, CSS, JavaScript, Flutter
+* **Other Tools:** Git, GitHub, Bitbucket, RESTful APIs
 
 ---
 
