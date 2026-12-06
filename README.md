@@ -1,97 +1,77 @@
-# Hi, I'm Yaman 👋
+<div align="center">
 
-**Backend .NET Developer | Clean Architecture Enthusiast | Problem Solver**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yaman%20Al%20Khatib&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Software%20Engineer&descSize=18&descAlignY=58" alt="Yaman Al Khatib, Full-Stack Software Engineer" width="100%" />
 
-I’m a self-driven software developer with **2+ years of experience** building backend systems and scalable enterprise solutions. Passionate about clean, maintainable code and leveraging modern technologies to solve real-world problems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaman-alkhatib)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:it.yaman.khateeb@gmail.com)
+[![Dolphios](https://img.shields.io/badge/dolphios.com-0E7490?style=flat-square&logo=googlechrome&logoColor=white)](https://dolphios.com)
 
----
+</div>
+
+I'm a full-stack software engineer in Damascus, Syria. I build and run multi-tenant SaaS products end to end, from domain design to deployment and monitoring.
+
+Most of my work is in .NET with the ABP Framework and Domain-Driven Design, Angular and PostgreSQL. Lately I've been building AI features with FastAPI and RAG. I've delivered systems for a government ministry, a healthcare platform for Syria, and a school management SaaS used by schools in Turkey.
+
+Right now I'm working on a healthcare platform at [Dolphios](https://dolphios.com) and on Imran, an AI-powered ERP for construction companies.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,angular,py,fastapi,php,laravel,nuxtjs,cpp&perline=10" alt="C#, .NET, TypeScript, Angular, Python, FastAPI, PHP, Laravel, Nuxt, C++" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq,docker,linux,grafana,git,github,gitlab&perline=10" alt="PostgreSQL, MySQL, Redis, RabbitMQ, Docker, Linux, Grafana, Git, GitHub, GitLab" />
+</p>
+
+Architecture: DDD, Clean Architecture, multi-tenant SaaS, REST APIs<br/>
+AI: RAG, LLM agents<br/>
+Observability: OpenTelemetry, Grafana, Seq<br/>
+Also: payment gateways, subscription billing, push notifications, real-time chat, background jobs
 
 ## Experience
-Kuality AI 07/2025 - Present
-Backend Software Engineer – Enterprise Systems
-• Built key modules for Jet Plus, an accounting platform built on Domain Driven Architecture for a Gulf based jet services company.
-Implemented reporting modules, combining accounting rules with data synced from a legacy system.
-• Built and maintained features for invoice and payment processing with a focus on currency
-exchange differences and performance.
-• Integrating with legacy system to allow syncing operating data
 
-## 🚀 Tech Stack
+### Dolphios · Full-Stack Developer
 
-* **Languages & Frameworks:** C#, ASP.NET Core, ABP Framework, EF Core (Advanced), ADO.NET, SQL Server
-* **Architecture & Design:** Domain-Driven Design (DDD), Clean Architecture, SOLID Principles, Modular Systems
-* **Frontend & Cross-Platform:** Angular, HTML, CSS, JavaScript, Flutter
-* **Other Tools:** Git, GitHub, Bitbucket, RESTful APIs
+**Research Paper Management System, Ministry of Culture** (Directorate-General of Antiquities and Museums)
+- Replaced paper-based workflows with one system covering submission, reviewer assignment, peer review, approval and publication in the directorate's digital journal.
+- Used by researchers in Syria and France. Phase 1 is delivered; phase 2 is in progress.
 
----
+**Healthcare platform for Syria** (ABP Framework, PostgreSQL, Docker)
+- Patients find doctors on a map, book visits and share their medical history with the doctor.
+- I delivered the admin portal and am now building the patient experience.
 
-## 📚 Certifications & Training
+**Al-Najm Organization ERP** (Laravel, Nuxt)
+- Took over an ERP its previous team had abandoned for over a year and led the team to finish and deploy it ahead of schedule. The organization now runs its HR and finances on it.
+- Worked on the accounting, HR and content modules and refactored the legacy code into a modular architecture.
+- Built a multi-currency module integrated with a third-party banking provider.
 
-* Completed **25+ Programming Advices Roadmap Courses** (Foundations → Advanced Data Structures & Algorithms, OOP, SOLID Principles, Databases, Networking, C#, Full Projects) – All Certified
-* Advanced EF Core
-* Deep Dive HTML
-* RESTful APIs on .NET Core
-* Flutter Development 
-* SQL (Levels 1 & 2 + Database Projects)
-* Introduction to Software Engineering (University Course – Certified)
+### Apptech Systems · Full-Stack Engineer (contract)
 
----
+Owned Alwael School Management, one of the company's core SaaS products, used by schools in Turkey and now entering the Syrian market. It covers the whole student lifecycle, from registration and fees to grades and graduation.
 
-## 🏗️ Featured Projects
+- Designed a timetable generation algorithm that replaced three weeks of manual, conflict-prone scheduling with a five-minute run for a whole school. When the input data isn't enough, it tells admins what's missing.
+- Built the subscription and billing layer: SaaS plans, tenant payments and payment gateway integrations.
+- Delivered real-time chat, push notifications and scheduled background jobs, and worked with the mobile team on the parents' app.
+- Worked on both the host platform that manages tenants and the school portal, moving from backend (.NET, ABP, DDD) to full stack with Angular.
+- Set up observability with OpenTelemetry, Grafana and Seq, and ran the Docker services for PostgreSQL, RabbitMQ and Redis.
 
-### 🔹 [Naqra – Digital NFC Business Card System](#)
+### Kuality.AI · Full-Stack Developer
 
-A scalable platform for creating & sharing smart NFC-enabled business cards.
+JetPlus, a logistics supplier serving UAE government entities.
 
-* Backend with ASP.NET Core & DDD
-* RESTful APIs for secure contact management
-* Flutter Web UI for cross-platform accessibility
+- Built the accounting reporting module, syncing financial and operational data from a legacy system, working with the project's accounting consultant to get the ERP concepts right.
+- Developed journals, invoices and email services with dynamic templates.
+- Cut latency in complex forms by 40% by reworking how they load data.
+- Built secure import and export across the main entities for data migration.
 
-### 🔹 Global Accounting System (Contribution)
+### Freelance · Full-Stack Developer
 
-Contributed to the development of an enterprise accounting system for airport operations.
+- **Naqra**: a digital profile platform where people share their details with one tap of an NFC card. I did everything from the UX to deployment and marketing.
+- **Library management system**: courses, book borrowing, and the library's income and expenses.
 
-* Built reporting modules & automated email workflows
-* Enhanced backend performance using ASP.NET Core & EF Core
+## Side project
 
-### 🔹 [Medical Clinic Backend API](#)
+**Imran** (in progress): an AI-powered ERP for construction companies. Its agent turns client chats into ready proposals, on a FastAPI backend with a RAG pipeline.
 
-Scalable .NET 8 Web API for healthcare management.
+## Education
 
-* Patient/doctor registration & authentication
-* JWT authorization & EF Core integration
-
-### 🔹 [The Story Corner – Management System](#)
-
-Library system with modules for books, borrowing, and financial tracking.
-
----
-
-## 🌍 Languages
-
-* **Arabic:** Native
-* **English:** Professional Working Proficiency
-
----
-
-## 📫 Connect With Me
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/yaman-alkhatib)
-* 💻 [GitHub](https://github.com/Yaman-Khatib)
-* ✉️ Email: [yaman.khateeb.hasni@gmail.com](mailto:yaman.khateeb.hasni@gmail.com)
-
----
-
-<!--
-**Yaman-Khatib/Yaman-Khatib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+B.Sc. Software Engineering, Syrian Private University. Full academic scholarship, GPA 3.53.
